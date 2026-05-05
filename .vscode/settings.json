@@ -1,0 +1,9 @@
+{
+  "[ruby]": {
+    "editor.defaultFormatter": "Shopify.ruby-lsp",
+    "editor.formatOnSave": true,
+    "editor.insertSpaces": true,
+    "editor.tabSize": 2
+  },
+  "rubyLsp.rubyExecutablePath": "/opt/homebrew/opt/ruby/bin/ruby"
+}
